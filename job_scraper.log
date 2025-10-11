@@ -1,0 +1,329 @@
+2025-10-11 02:14:05,650 - INFO - Starting full job scraping pipeline...
+2025-10-11 02:14:05,651 - INFO - Starting job scraping process...
+2025-10-11 02:14:05,651 - INFO - Searching for: accountant Melbourne
+2025-10-11 02:14:06,566 - INFO - Found 11 jobs for 'accountant Melbourne'
+2025-10-11 02:14:06,566 - INFO - Searching for: tax accountant Melbourne
+2025-10-11 02:14:07,293 - INFO - Found 9 jobs for 'tax accountant Melbourne'
+2025-10-11 02:14:07,293 - INFO - Searching for: CPA Melbourne
+2025-10-11 02:14:07,912 - INFO - Found 14 jobs for 'CPA Melbourne'
+2025-10-11 02:14:07,913 - INFO - Total jobs scraped: 34
+2025-10-11 02:14:07,913 - INFO - Processing and filtering jobs...
+2025-10-11 02:14:27,365 - INFO - Starting full job scraping pipeline...
+2025-10-11 02:14:27,365 - INFO - Starting job scraping process...
+2025-10-11 02:14:27,366 - INFO - Searching for: accountant Melbourne
+2025-10-11 02:14:28,486 - INFO - Found 11 jobs for 'accountant Melbourne'
+2025-10-11 02:14:28,486 - INFO - Searching for: tax accountant Melbourne
+2025-10-11 02:14:29,178 - INFO - Found 9 jobs for 'tax accountant Melbourne'
+2025-10-11 02:14:29,178 - INFO - Searching for: CPA Melbourne
+2025-10-11 02:14:29,745 - INFO - Found 14 jobs for 'CPA Melbourne'
+2025-10-11 02:14:29,746 - INFO - Total jobs scraped: 34
+2025-10-11 02:14:29,746 - INFO - Processing and filtering jobs...
+2025-10-11 02:15:06,969 - INFO - Starting full job scraping pipeline...
+2025-10-11 02:15:06,969 - INFO - Starting job scraping process...
+2025-10-11 02:15:06,969 - INFO - Searching for: accountant Melbourne
+2025-10-11 02:15:07,682 - INFO - Found 11 jobs for 'accountant Melbourne'
+2025-10-11 02:15:07,683 - INFO - Searching for: tax accountant Melbourne
+2025-10-11 02:15:08,425 - INFO - Found 9 jobs for 'tax accountant Melbourne'
+2025-10-11 02:15:08,425 - INFO - Searching for: CPA Melbourne
+2025-10-11 02:15:08,928 - INFO - Found 14 jobs for 'CPA Melbourne'
+2025-10-11 02:15:08,928 - INFO - Total jobs scraped: 34
+2025-10-11 02:15:08,929 - INFO - Processing and filtering jobs...
+2025-10-11 02:15:31,367 - INFO - Starting full job scraping pipeline...
+2025-10-11 02:15:31,367 - INFO - Starting job scraping process...
+2025-10-11 02:15:31,367 - INFO - Searching for: accountant Melbourne
+2025-10-11 02:15:32,059 - INFO - Found 11 jobs for 'accountant Melbourne'
+2025-10-11 02:15:32,060 - INFO - Searching for: tax accountant Melbourne
+2025-10-11 02:15:32,892 - INFO - Found 9 jobs for 'tax accountant Melbourne'
+2025-10-11 02:15:32,892 - INFO - Searching for: CPA Melbourne
+2025-10-11 02:15:33,563 - INFO - Found 14 jobs for 'CPA Melbourne'
+2025-10-11 02:15:33,566 - INFO - Total jobs scraped: 34
+2025-10-11 02:15:33,566 - INFO - Processing and filtering jobs...
+2025-10-11 02:15:55,809 - INFO - Starting full job scraping pipeline...
+2025-10-11 02:15:55,809 - INFO - Starting job scraping process...
+2025-10-11 02:15:55,809 - INFO - Searching for: accountant Melbourne
+2025-10-11 02:15:56,482 - INFO - Found 11 jobs for 'accountant Melbourne'
+2025-10-11 02:15:56,482 - INFO - Searching for: tax accountant Melbourne
+2025-10-11 02:15:57,109 - INFO - Found 9 jobs for 'tax accountant Melbourne'
+2025-10-11 02:15:57,109 - INFO - Searching for: CPA Melbourne
+2025-10-11 02:15:57,717 - INFO - Found 14 jobs for 'CPA Melbourne'
+2025-10-11 02:15:57,718 - INFO - Total jobs scraped: 34
+2025-10-11 02:15:57,718 - INFO - Processing and filtering jobs...
+2025-10-11 02:16:26,837 - INFO - Starting full job scraping pipeline...
+2025-10-11 02:16:26,837 - INFO - Starting job scraping process...
+2025-10-11 02:16:26,837 - INFO - Searching for: accountant Melbourne
+2025-10-11 02:16:27,827 - INFO - Found 11 jobs for 'accountant Melbourne'
+2025-10-11 02:16:27,827 - INFO - Searching for: tax accountant Melbourne
+2025-10-11 02:16:28,459 - INFO - Found 9 jobs for 'tax accountant Melbourne'
+2025-10-11 02:16:28,459 - INFO - Searching for: CPA Melbourne
+2025-10-11 02:16:29,199 - INFO - Found 14 jobs for 'CPA Melbourne'
+2025-10-11 02:16:29,199 - INFO - Total jobs scraped: 34
+2025-10-11 02:16:29,199 - INFO - Processing and filtering jobs...
+2025-10-11 02:16:54,133 - INFO - Starting full job scraping pipeline...
+2025-10-11 02:16:54,134 - INFO - Starting job scraping process...
+2025-10-11 02:16:54,134 - INFO - Searching for: accountant Melbourne
+2025-10-11 02:16:54,832 - INFO - Found 11 jobs for 'accountant Melbourne'
+2025-10-11 02:16:54,832 - INFO - Searching for: tax accountant Melbourne
+2025-10-11 02:16:56,457 - INFO - Found 9 jobs for 'tax accountant Melbourne'
+2025-10-11 02:16:56,457 - INFO - Searching for: CPA Melbourne
+2025-10-11 02:16:57,034 - INFO - Found 14 jobs for 'CPA Melbourne'
+2025-10-11 02:16:57,034 - INFO - Total jobs scraped: 34
+2025-10-11 02:16:57,035 - INFO - Processing and filtering jobs...
+2025-10-11 02:17:16,670 - INFO - Starting full job scraping pipeline...
+2025-10-11 02:17:16,670 - INFO - Starting job scraping process...
+2025-10-11 02:17:16,670 - INFO - Searching for: accountant Melbourne
+2025-10-11 02:17:17,410 - INFO - Found 11 jobs for 'accountant Melbourne'
+2025-10-11 02:17:17,410 - INFO - Searching for: tax accountant Melbourne
+2025-10-11 02:17:18,048 - INFO - Found 9 jobs for 'tax accountant Melbourne'
+2025-10-11 02:17:18,049 - INFO - Searching for: CPA Melbourne
+2025-10-11 02:17:18,710 - INFO - Found 14 jobs for 'CPA Melbourne'
+2025-10-11 02:17:18,711 - INFO - Total jobs scraped: 34
+2025-10-11 02:17:18,711 - INFO - Processing and filtering jobs...
+2025-10-11 02:18:30,974 - INFO - Starting full job scraping pipeline...
+2025-10-11 02:18:30,975 - INFO - Starting job scraping process...
+2025-10-11 02:18:30,975 - INFO - Searching for: accountant Melbourne
+2025-10-11 02:18:31,944 - INFO - Found 11 jobs for 'accountant Melbourne'
+2025-10-11 02:18:31,944 - INFO - Searching for: tax accountant Melbourne
+2025-10-11 02:18:32,572 - INFO - Found 9 jobs for 'tax accountant Melbourne'
+2025-10-11 02:18:32,572 - INFO - Searching for: CPA Melbourne
+2025-10-11 02:18:33,205 - INFO - Found 14 jobs for 'CPA Melbourne'
+2025-10-11 02:18:33,206 - INFO - Total jobs scraped: 34
+2025-10-11 02:18:33,206 - INFO - Processing and filtering jobs...
+2025-10-11 02:18:58,608 - INFO - Starting full job scraping pipeline...
+2025-10-11 02:18:58,609 - INFO - Starting job scraping process...
+2025-10-11 02:18:58,609 - INFO - Searching for: accountant Melbourne
+2025-10-11 02:18:59,310 - INFO - Found 11 jobs for 'accountant Melbourne'
+2025-10-11 02:18:59,310 - INFO - Searching for: tax accountant Melbourne
+2025-10-11 02:18:59,952 - INFO - Found 9 jobs for 'tax accountant Melbourne'
+2025-10-11 02:18:59,952 - INFO - Searching for: CPA Melbourne
+2025-10-11 02:19:00,476 - INFO - Found 14 jobs for 'CPA Melbourne'
+2025-10-11 02:19:00,476 - INFO - Total jobs scraped: 34
+2025-10-11 02:19:00,476 - INFO - Processing and filtering jobs...
+2025-10-11 02:19:58,470 - INFO - Starting full job scraping pipeline...
+2025-10-11 02:19:58,470 - INFO - Starting job scraping process...
+2025-10-11 02:19:58,470 - INFO - Searching for: accountant Melbourne
+2025-10-11 02:19:59,153 - INFO - Found 11 jobs for 'accountant Melbourne'
+2025-10-11 02:19:59,153 - INFO - Searching for: tax accountant Melbourne
+2025-10-11 02:19:59,868 - INFO - Found 9 jobs for 'tax accountant Melbourne'
+2025-10-11 02:19:59,868 - INFO - Searching for: CPA Melbourne
+2025-10-11 02:20:00,497 - INFO - Found 14 jobs for 'CPA Melbourne'
+2025-10-11 02:20:00,497 - INFO - Total jobs scraped: 34
+2025-10-11 02:20:00,498 - INFO - Processing and filtering jobs...
+2025-10-11 02:20:53,256 - INFO - Starting full job scraping pipeline...
+2025-10-11 02:20:53,256 - INFO - Starting job scraping process...
+2025-10-11 02:20:53,256 - INFO - Searching for: accountant Melbourne
+2025-10-11 02:20:53,993 - INFO - Found 11 jobs for 'accountant Melbourne'
+2025-10-11 02:20:53,994 - INFO - Searching for: tax accountant Melbourne
+2025-10-11 02:20:54,692 - INFO - Found 9 jobs for 'tax accountant Melbourne'
+2025-10-11 02:20:54,692 - INFO - Searching for: CPA Melbourne
+2025-10-11 02:20:55,266 - INFO - Found 14 jobs for 'CPA Melbourne'
+2025-10-11 02:20:55,267 - INFO - Total jobs scraped: 34
+2025-10-11 02:20:55,267 - INFO - Processing and filtering jobs...
+2025-10-11 02:21:17,317 - INFO - Starting full job scraping pipeline...
+2025-10-11 02:21:17,317 - INFO - Starting job scraping process...
+2025-10-11 02:21:17,318 - INFO - Searching for: accountant Melbourne
+2025-10-11 02:21:18,078 - INFO - Found 11 jobs for 'accountant Melbourne'
+2025-10-11 02:21:18,078 - INFO - Searching for: tax accountant Melbourne
+2025-10-11 02:21:18,816 - INFO - Found 9 jobs for 'tax accountant Melbourne'
+2025-10-11 02:21:18,816 - INFO - Searching for: CPA Melbourne
+2025-10-11 02:21:19,373 - INFO - Found 14 jobs for 'CPA Melbourne'
+2025-10-11 02:21:19,374 - INFO - Total jobs scraped: 34
+2025-10-11 02:21:19,374 - INFO - Processing and filtering jobs...
+2025-10-11 02:21:42,043 - INFO - Starting full job scraping pipeline...
+2025-10-11 02:21:42,043 - INFO - Starting job scraping process...
+2025-10-11 02:21:42,043 - INFO - Searching for: accountant Melbourne
+2025-10-11 02:21:42,651 - INFO - Found 11 jobs for 'accountant Melbourne'
+2025-10-11 02:21:42,651 - INFO - Searching for: tax accountant Melbourne
+2025-10-11 02:21:43,327 - INFO - Found 9 jobs for 'tax accountant Melbourne'
+2025-10-11 02:21:43,327 - INFO - Searching for: CPA Melbourne
+2025-10-11 02:21:43,841 - INFO - Found 14 jobs for 'CPA Melbourne'
+2025-10-11 02:21:43,841 - INFO - Total jobs scraped: 34
+2025-10-11 02:21:43,842 - INFO - Processing and filtering jobs...
+2025-10-11 02:22:06,437 - INFO - Starting full job scraping pipeline...
+2025-10-11 02:22:06,437 - INFO - Starting job scraping process...
+2025-10-11 02:22:06,437 - INFO - Searching for: accountant Melbourne
+2025-10-11 02:22:07,203 - INFO - Found 11 jobs for 'accountant Melbourne'
+2025-10-11 02:22:07,203 - INFO - Searching for: tax accountant Melbourne
+2025-10-11 02:22:07,865 - INFO - Found 9 jobs for 'tax accountant Melbourne'
+2025-10-11 02:22:07,865 - INFO - Searching for: CPA Melbourne
+2025-10-11 02:22:08,465 - INFO - Found 14 jobs for 'CPA Melbourne'
+2025-10-11 02:22:08,466 - INFO - Total jobs scraped: 34
+2025-10-11 02:22:08,466 - INFO - Processing and filtering jobs...
+2025-10-11 02:22:32,747 - INFO - Starting full job scraping pipeline...
+2025-10-11 02:22:32,747 - INFO - Starting job scraping process...
+2025-10-11 02:22:32,748 - INFO - Searching for: accountant Melbourne
+2025-10-11 02:22:33,551 - INFO - Found 11 jobs for 'accountant Melbourne'
+2025-10-11 02:22:33,552 - INFO - Searching for: tax accountant Melbourne
+2025-10-11 02:22:34,116 - INFO - Found 9 jobs for 'tax accountant Melbourne'
+2025-10-11 02:22:34,116 - INFO - Searching for: CPA Melbourne
+2025-10-11 02:22:34,716 - INFO - Found 14 jobs for 'CPA Melbourne'
+2025-10-11 02:22:34,718 - INFO - Total jobs scraped: 34
+2025-10-11 02:22:34,721 - INFO - Processing and filtering jobs...
+2025-10-11 02:24:24,631 - INFO - Starting full job scraping pipeline...
+2025-10-11 02:24:24,631 - INFO - Starting job scraping process...
+2025-10-11 02:24:24,631 - INFO - Searching for: accountant Melbourne
+2025-10-11 02:24:25,250 - INFO - Found 11 jobs for 'accountant Melbourne'
+2025-10-11 02:24:25,251 - INFO - Searching for: tax accountant Melbourne
+2025-10-11 02:24:25,882 - INFO - Found 9 jobs for 'tax accountant Melbourne'
+2025-10-11 02:24:25,883 - INFO - Searching for: CPA Melbourne
+2025-10-11 02:24:26,389 - INFO - Found 14 jobs for 'CPA Melbourne'
+2025-10-11 02:24:26,390 - INFO - Total jobs scraped: 34
+2025-10-11 02:24:26,390 - INFO - Processing and filtering jobs...
+2025-10-11 02:24:51,393 - INFO - Starting full job scraping pipeline...
+2025-10-11 02:24:51,393 - INFO - Starting job scraping process...
+2025-10-11 02:24:51,393 - INFO - Searching for: accountant Melbourne
+2025-10-11 02:24:52,274 - INFO - Found 11 jobs for 'accountant Melbourne'
+2025-10-11 02:24:52,274 - INFO - Searching for: tax accountant Melbourne
+2025-10-11 02:24:52,885 - INFO - Found 9 jobs for 'tax accountant Melbourne'
+2025-10-11 02:24:52,885 - INFO - Searching for: CPA Melbourne
+2025-10-11 02:24:53,479 - INFO - Found 14 jobs for 'CPA Melbourne'
+2025-10-11 02:24:53,479 - INFO - Total jobs scraped: 34
+2025-10-11 02:24:53,480 - INFO - Processing and filtering jobs...
+2025-10-11 02:25:17,582 - INFO - Starting full job scraping pipeline...
+2025-10-11 02:25:17,582 - INFO - Starting job scraping process...
+2025-10-11 02:25:17,582 - INFO - Searching for: accountant Melbourne
+2025-10-11 02:25:18,573 - INFO - Found 11 jobs for 'accountant Melbourne'
+2025-10-11 02:25:18,574 - INFO - Searching for: tax accountant Melbourne
+2025-10-11 02:25:19,421 - INFO - Found 9 jobs for 'tax accountant Melbourne'
+2025-10-11 02:25:19,421 - INFO - Searching for: CPA Melbourne
+2025-10-11 02:25:20,446 - INFO - Found 14 jobs for 'CPA Melbourne'
+2025-10-11 02:25:20,447 - INFO - Total jobs scraped: 34
+2025-10-11 02:25:20,447 - INFO - Processing and filtering jobs...
+2025-10-11 03:32:22,218 - INFO - Starting full job scraping pipeline...
+2025-10-11 03:32:22,218 - INFO - Starting job scraping process...
+2025-10-11 03:32:22,219 - INFO - Searching for: accountant Melbourne
+2025-10-11 03:32:23,269 - INFO - Found 11 jobs for 'accountant Melbourne'
+2025-10-11 03:32:23,273 - INFO - Searching for: tax accountant Melbourne
+2025-10-11 03:32:24,139 - INFO - Found 9 jobs for 'tax accountant Melbourne'
+2025-10-11 03:32:24,139 - INFO - Searching for: CPA Melbourne
+2025-10-11 03:32:24,859 - INFO - Found 14 jobs for 'CPA Melbourne'
+2025-10-11 03:32:24,863 - INFO - Total jobs scraped: 34
+2025-10-11 03:32:24,863 - INFO - Processing and filtering jobs...
+2025-10-11 03:38:36,885 - INFO - Starting full job scraping pipeline...
+2025-10-11 03:38:36,885 - INFO - Starting job scraping process...
+2025-10-11 03:38:36,885 - INFO - Searching for: accountant Melbourne
+2025-10-11 03:38:38,022 - INFO - Found 11 jobs for 'accountant Melbourne'
+2025-10-11 03:38:38,022 - INFO - Searching for: tax accountant Melbourne
+2025-10-11 03:38:39,159 - INFO - Found 9 jobs for 'tax accountant Melbourne'
+2025-10-11 03:38:39,159 - INFO - Searching for: CPA Melbourne
+2025-10-11 03:38:40,294 - INFO - Found 14 jobs for 'CPA Melbourne'
+2025-10-11 03:38:40,294 - INFO - Total jobs scraped: 34
+2025-10-11 03:38:40,295 - INFO - Processing and filtering jobs...
+2025-10-11 03:39:52,157 - INFO - Starting full job scraping pipeline...
+2025-10-11 03:39:52,157 - INFO - Starting job scraping process...
+2025-10-11 03:39:52,158 - INFO - Searching for: accountant Melbourne
+2025-10-11 03:39:53,351 - INFO - Found 11 jobs for 'accountant Melbourne'
+2025-10-11 03:39:53,352 - INFO - Searching for: tax accountant Melbourne
+2025-10-11 03:39:54,514 - INFO - Found 9 jobs for 'tax accountant Melbourne'
+2025-10-11 03:39:54,514 - INFO - Searching for: CPA Melbourne
+2025-10-11 03:39:55,638 - INFO - Found 14 jobs for 'CPA Melbourne'
+2025-10-11 03:39:55,638 - INFO - Total jobs scraped: 34
+2025-10-11 03:39:55,639 - INFO - Processing and filtering jobs...
+2025-10-11 03:40:54,301 - INFO - Starting job scraping process...
+2025-10-11 03:40:54,301 - INFO - Searching for: accountant Melbourne
+2025-10-11 03:40:54,872 - INFO - Found 2 jobs for 'accountant Melbourne'
+2025-10-11 03:40:54,873 - INFO - Searching for: tax accountant Melbourne
+2025-10-11 03:40:55,891 - INFO - Found 2 jobs for 'tax accountant Melbourne'
+2025-10-11 03:40:55,891 - INFO - Searching for: CPA Melbourne
+2025-10-11 03:40:56,917 - INFO - Found 2 jobs for 'CPA Melbourne'
+2025-10-11 03:40:56,918 - INFO - Total jobs scraped: 6
+2025-10-11 03:40:56,918 - INFO - Processing and filtering jobs...
+2025-10-11 03:41:20,319 - INFO - Starting full job scraping pipeline...
+2025-10-11 03:41:20,319 - INFO - Starting job scraping process...
+2025-10-11 03:41:20,319 - INFO - Searching for: accountant Melbourne
+2025-10-11 03:41:20,907 - INFO - Found 11 jobs for 'accountant Melbourne'
+2025-10-11 03:41:20,908 - INFO - Searching for: tax accountant Melbourne
+2025-10-11 03:41:21,488 - INFO - Found 9 jobs for 'tax accountant Melbourne'
+2025-10-11 03:41:21,488 - INFO - Searching for: CPA Melbourne
+2025-10-11 03:41:22,056 - INFO - Found 14 jobs for 'CPA Melbourne'
+2025-10-11 03:41:22,057 - INFO - Total jobs scraped: 34
+2025-10-11 03:41:22,057 - INFO - Processing and filtering jobs...
+2025-10-11 03:41:22,103 - INFO - Found 9 matching jobs
+2025-10-11 03:41:22,108 - INFO - Saved 9 jobs to melbourne_accounting_jobs.csv
+2025-10-11 03:41:22,108 - INFO - Pipeline completed successfully. Found 9 matching jobs.
+2025-10-11 03:44:34,314 - INFO - Melbourne Accounting Jobs Scraper Starting...
+2025-10-11 03:44:34,314 - WARNING - Airtable credentials not found. Jobs will only be saved to CSV.
+2025-10-11 03:44:34,314 - INFO - Starting full job scraping pipeline...
+2025-10-11 03:44:34,314 - INFO - Starting job scraping process...
+2025-10-11 03:44:34,314 - INFO - Searching for: accountant Melbourne
+2025-10-11 03:44:46,153 - INFO - Found 25 jobs for 'accountant Melbourne'
+2025-10-11 03:44:46,153 - INFO - Searching for: tax accountant Melbourne
+2025-10-11 03:44:55,060 - INFO - Found 23 jobs for 'tax accountant Melbourne'
+2025-10-11 03:44:55,060 - INFO - Searching for: CPA Melbourne
+2025-10-11 03:45:06,141 - INFO - Found 31 jobs for 'CPA Melbourne'
+2025-10-11 03:45:06,142 - INFO - Total jobs scraped: 79
+2025-10-11 03:45:06,142 - INFO - Processing and filtering jobs...
+2025-10-11 03:45:06,161 - INFO - Found 7 matching jobs
+2025-10-11 03:45:06,164 - INFO - Saved 7 jobs to melbourne_accounting_jobs.csv
+2025-10-11 03:45:06,164 - INFO - Pipeline completed successfully. Found 7 matching jobs.
+2025-10-11 03:45:06,164 - INFO - Top 5 matching jobs:
+2025-10-11 03:45:06,164 - INFO - 1. Senior Finance Analyst at Telstra (Score: 0.426)
+2025-10-11 03:45:06,164 - INFO -    Contact: recruitment@health.telstra.com
+2025-10-11 03:45:06,164 - INFO - 2. Financial Accountant at Fronditha Care (Score: 0.300)
+2025-10-11 03:45:06,164 - INFO - 3. Accountant / Senior Accountant (Business Services) at ASM Chartered Accountants (Score: 0.300)
+2025-10-11 03:45:06,165 - INFO - 4. Senior Financial Accountant at The Hassett Group (Score: 0.300)
+2025-10-11 03:45:06,165 - INFO - 5. Senior Financial Accountant at TwoScots Recruitment (Score: 0.300)
+2025-10-11 03:47:25,492 - INFO - Starting full job scraping pipeline...
+2025-10-11 03:47:25,492 - INFO - Starting job scraping process...
+2025-10-11 03:47:25,493 - INFO - Searching for: accountant Melbourne
+2025-10-11 03:47:26,222 - INFO - Found 11 jobs for 'accountant Melbourne'
+2025-10-11 03:47:26,222 - INFO - Searching for: tax accountant Melbourne
+2025-10-11 03:47:27,251 - INFO - Found 9 jobs for 'tax accountant Melbourne'
+2025-10-11 03:47:27,252 - INFO - Searching for: CPA Melbourne
+2025-10-11 03:47:28,293 - INFO - Found 14 jobs for 'CPA Melbourne'
+2025-10-11 03:47:28,293 - INFO - Total jobs scraped: 34
+2025-10-11 03:47:28,293 - INFO - Processing and filtering jobs...
+2025-10-11 03:47:28,298 - INFO - Found 0 matching jobs
+2025-10-11 03:47:28,299 - WARNING - No jobs matched the user's profile criteria.
+2025-10-11 03:47:44,794 - INFO - Starting full job scraping pipeline...
+2025-10-11 03:47:44,795 - INFO - Starting job scraping process...
+2025-10-11 03:47:44,795 - INFO - Searching for: accountant Melbourne
+2025-10-11 03:47:47,514 - INFO - Found 11 jobs for 'accountant Melbourne'
+2025-10-11 03:47:47,515 - INFO - Searching for: tax accountant Melbourne
+2025-10-11 03:47:48,899 - INFO - Found 9 jobs for 'tax accountant Melbourne'
+2025-10-11 03:47:48,899 - INFO - Searching for: CPA Melbourne
+2025-10-11 03:47:51,599 - INFO - Found 14 jobs for 'CPA Melbourne'
+2025-10-11 03:47:51,599 - INFO - Total jobs scraped: 34
+2025-10-11 03:47:51,600 - INFO - Processing and filtering jobs...
+2025-10-11 03:47:51,605 - INFO - Found 0 matching jobs
+2025-10-11 03:47:51,605 - WARNING - No jobs matched the user's profile criteria.
+2025-10-11 03:47:51,605 - INFO - Starting full job scraping pipeline...
+2025-10-11 03:47:51,605 - INFO - Starting job scraping process...
+2025-10-11 03:47:51,605 - INFO - Searching for: accountant Melbourne
+2025-10-11 03:47:54,304 - INFO - Found 11 jobs for 'accountant Melbourne'
+2025-10-11 03:47:54,304 - INFO - Searching for: tax accountant Melbourne
+2025-10-11 03:47:55,428 - INFO - Found 9 jobs for 'tax accountant Melbourne'
+2025-10-11 03:47:55,428 - INFO - Searching for: CPA Melbourne
+2025-10-11 03:47:56,630 - INFO - Found 14 jobs for 'CPA Melbourne'
+2025-10-11 03:47:56,631 - INFO - Total jobs scraped: 34
+2025-10-11 03:47:56,631 - INFO - Processing and filtering jobs...
+2025-10-11 03:47:56,636 - INFO - Found 0 matching jobs
+2025-10-11 03:47:56,636 - WARNING - No jobs matched the user's profile criteria.
+2025-10-11 03:52:28,546 - INFO - Starting full job scraping pipeline...
+2025-10-11 03:52:28,546 - INFO - Starting job scraping process...
+2025-10-11 03:52:28,547 - INFO - Searching for: accountant Melbourne
+2025-10-11 03:52:29,683 - INFO - Found 10 jobs for 'accountant Melbourne'
+2025-10-11 03:52:29,683 - INFO - Searching for: tax accountant Melbourne
+2025-10-11 03:52:30,813 - INFO - Found 8 jobs for 'tax accountant Melbourne'
+2025-10-11 03:52:30,813 - INFO - Searching for: CPA Melbourne
+2025-10-11 03:52:31,954 - INFO - Found 14 jobs for 'CPA Melbourne'
+2025-10-11 03:52:31,955 - INFO - Total jobs scraped: 32
+2025-10-11 03:52:31,955 - INFO - Processing and filtering jobs...
+2025-10-11 03:52:31,960 - INFO - Found 0 matching jobs
+2025-10-11 03:52:31,960 - WARNING - No jobs matched the user's profile criteria.
+2025-10-11 03:52:31,960 - INFO - Starting full job scraping pipeline...
+2025-10-11 03:52:31,961 - INFO - Starting job scraping process...
+2025-10-11 03:52:31,961 - INFO - Searching for: accountant Melbourne
+2025-10-11 03:52:34,656 - INFO - Found 10 jobs for 'accountant Melbourne'
+2025-10-11 03:52:34,656 - INFO - Searching for: tax accountant Melbourne
+2025-10-11 03:52:35,787 - INFO - Found 8 jobs for 'tax accountant Melbourne'
+2025-10-11 03:52:35,787 - INFO - Searching for: CPA Melbourne
+2025-10-11 03:52:36,968 - INFO - Found 14 jobs for 'CPA Melbourne'
+2025-10-11 03:52:36,970 - INFO - Total jobs scraped: 32
+2025-10-11 03:52:36,970 - INFO - Processing and filtering jobs...
+2025-10-11 03:52:36,975 - INFO - Found 0 matching jobs
+2025-10-11 03:52:36,976 - WARNING - No jobs matched the user's profile criteria.
+2025-10-11 03:56:33,142 - INFO - Starting job scraping process...
+2025-10-11 03:56:33,142 - INFO - Searching for: accountant Melbourne
+2025-10-11 03:56:35,810 - INFO - Searching for: tax accountant Melbourne
+2025-10-11 03:56:38,502 - INFO - Searching for: CPA Melbourne
+2025-10-11 03:56:41,181 - WARNING - No jobs found

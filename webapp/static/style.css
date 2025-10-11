@@ -1,0 +1,21 @@
+.card {
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+.job-card {
+    margin-bottom: 1rem;
+    transition: transform 0.2s;
+}
+
+.job-card:hover {
+    transform: translateY(-2px);
+}
+
+.salary-info {
+    color: #28a745;
+    font-weight: bold;
+}
+
+#loading {
+    margin: 2rem 0;
+}
